@@ -1,0 +1,17 @@
+# No external dependencies needed for this basic project
+# unittest is part of Python standard library
+```
+
+**6. Create `.gitignore`:**
+```
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+env/
